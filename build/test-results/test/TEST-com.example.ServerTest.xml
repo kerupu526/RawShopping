@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ServerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-04-24T15:44:53.762Z" hostname="BOOK-LVEBOVEVOR" time="3.822">
+  <properties/>
+  <testcase name="test root endpoint" classname="com.example.ServerTest" time="3.822"/>
+  <system-out><![CDATA[2026-04-25 00:44:55.558 [DefaultDispatcher-worker-2 @call-context#3] INFO  io.ktor.test - No ktor.deployment.watch patterns specified, automatic reload is not active.
+2026-04-25 00:44:56.833 [DefaultDispatcher-worker-3 @coroutine#4] INFO  Exposed - Preparing create tables statements took 18ms
+2026-04-25 00:44:56.835 [DefaultDispatcher-worker-3 @coroutine#4] INFO  Exposed - Executing create tables statements took 1ms
+2026-04-25 00:44:56.853 [DefaultDispatcher-worker-3 @coroutine#4] INFO  Exposed - Extracting table columns took 18ms
+2026-04-25 00:44:56.882 [DefaultDispatcher-worker-3 @coroutine#4] INFO  Exposed - Extracting primary keys took 29ms
+2026-04-25 00:44:56.891 [DefaultDispatcher-worker-3 @coroutine#4] INFO  Exposed - Preparing alter tables statements took 56ms
+2026-04-25 00:44:56.891 [DefaultDispatcher-worker-3 @coroutine#4] INFO  Exposed - Executing alter tables statements took 0ms
+2026-04-25 00:44:56.911 [DefaultDispatcher-worker-3 @coroutine#4] INFO  Exposed - Checking mapping consistence took 20ms
+2026-04-25 00:44:57.008 [DefaultDispatcher-worker-2 @coroutine#4] INFO  Exposed - Preparing create tables statements took 2ms
+2026-04-25 00:44:57.009 [DefaultDispatcher-worker-2 @coroutine#4] INFO  Exposed - Executing create tables statements took 0ms
+2026-04-25 00:44:57.018 [DefaultDispatcher-worker-2 @coroutine#4] INFO  Exposed - Extracting table columns took 8ms
+2026-04-25 00:44:57.131 [DefaultDispatcher-worker-2 @coroutine#4] INFO  Exposed - Extracting primary keys took 112ms
+2026-04-25 00:44:57.132 [DefaultDispatcher-worker-2 @coroutine#4] INFO  Exposed - Preparing alter tables statements took 122ms
+2026-04-25 00:44:57.133 [DefaultDispatcher-worker-2 @coroutine#4] INFO  Exposed - Executing alter tables statements took 0ms
+2026-04-25 00:44:57.278 [DefaultDispatcher-worker-2 @coroutine#4] INFO  Exposed - Checking mapping consistence took 145ms
+SQL: SELECT COUNT(*) FROM Items
+SQL: UPDATE Items SET owner_id=3 WHERE Items.owner_id IS NULL
+2026-04-25 00:44:57.362 [DefaultDispatcher-worker-2 @call-context#3] INFO  io.ktor.test - Application started in 1.834 seconds.
+2026-04-25 00:44:57.366 [DefaultDispatcher-worker-3 @coroutine#5] INFO  io.ktor.test - Responding at http://localhost:80
+2026-04-25 00:44:57.367 [DefaultDispatcher-worker-3 @coroutine#5] INFO  io.ktor.test - Responding at https://localhost:443
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
